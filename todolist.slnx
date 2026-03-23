@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="todolist/todolist.vcxproj" Id="a6057006-8d6b-4d53-b9b8-2dd6f5f68534" />
+</Solution>
